@@ -1,0 +1,5 @@
+# Тема нужна, чтобы страницы не отдавались голым HTML без стилей:
+# юридические документы читают с телефона, и ширина/типографика тут не косметика.
+title: Spectra — Legal
+description: Privacy Policy and Terms of Use for Spectra (virtual glasses try-on)
+theme: jekyll-theme-minimal
